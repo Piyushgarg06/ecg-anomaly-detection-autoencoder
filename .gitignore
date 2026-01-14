@@ -1,0 +1,75 @@
+=== 1. Python Environment and Builds ===
+
+Virtual Environment Folders (Crucial - never commit these)
+
+venv/
+.venv/
+env/
+.env
+
+Byte-compiled / optimal / temporary files
+
+pycache/
+*.pyc
+*.pyo
+*.pyd
+
+Installation files
+
+/dist
+/build
+*.egg-info/
+
+Python packaging tools (if used)
+
+Pipfile.lock
+
+Log files
+
+*.log
+celerybeat.pid
+
+Flask session data
+
+instance/
+.flaskenv
+
+=== 2. Data and Model Assets (Crucial for size limits) ===
+
+Ignore all CSV files (since they are large and sourced from Kaggle)
+
+*.csv
+
+Ignore all pickled files (Trained models, scalers, matrices)
+
+These files exceed GitHub's 100MB limit.
+
+*.pkl
+*.joblib
+*.h5
+*.hd5
+*.pt
+
+Ignore the KaggleHub cache directory
+
+KaggleHub downloads the data here, you don't need to commit it.
+
+.kaggle/
+
+=== 3. IDE and System Files ===
+
+VS Code
+
+.vscode/
+
+Jupyter Notebook Checkpoints
+
+.ipynb_checkpoints/
+
+macOS Finder files
+
+.DS_Store
+
+Windows thumbnail database
+
+Thumbs.db
