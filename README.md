@@ -105,15 +105,6 @@ Threshold-based classification metrics may be computed only as **secondary refer
 
 ---
 
-## Project Structure
-├── data/ # ECG data (not included if large)
-├── notebooks/ # Training and evaluation notebooks
-├── models/ # Saved model weights
-├── README.md
-├── .gitignore
-
----
-
 ## Future Work
 
 - Experiment with different bottleneck sizes
@@ -127,5 +118,6 @@ Threshold-based classification metrics may be computed only as **secondary refer
 
 This project demonstrates that autoencoders can effectively model normal ECG structure and detect anomalies using reconstruction error.  
 The approach is unsupervised, interpretable, and aligned with real-world anomaly detection requirements.
+
 
 
